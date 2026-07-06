@@ -1,0 +1,1 @@
+# Clue giver agent package

@@ -1,0 +1,102 @@
+[
+    {
+        "word": "dog",
+        "type": "blue"
+    },
+    {
+        "word": "cat",
+        "type": "red"
+    },
+    {
+        "word": "apple",
+        "type": "neutral"
+    },
+    {
+        "word": "car",
+        "type": "blue"
+    },
+    {
+        "word": "plane",
+        "type": "red"
+    },
+    {
+        "word": "fire",
+        "type": "neutral"
+    },
+    {
+        "word": "ice",
+        "type": "blue"
+    },
+    {
+        "word": "hot",
+        "type": "red"
+    },
+    {
+        "word": "cold",
+        "type": "neutral"
+    },
+    {
+        "word": "train",
+        "type": "blue"
+    },
+    {
+        "word": "computer",
+        "type": "red"
+    },
+    {
+        "word": "mouse",
+        "type": "neutral"
+    },
+    {
+        "word": "keyboard",
+        "type": "blue"
+    },
+    {
+        "word": "screen",
+        "type": "red"
+    },
+    {
+        "word": "phone",
+        "type": "neutral"
+    },
+    {
+        "word": "king",
+        "type": "blue"
+    },
+    {
+        "word": "queen",
+        "type": "red"
+    },
+    {
+        "word": "castle",
+        "type": "neutral"
+    },
+    {
+        "word": "sword",
+        "type": "blue"
+    },
+    {
+        "word": "shield",
+        "type": "red"
+    },
+    {
+        "word": "bank",
+        "type": "neutral"
+    },
+    {
+        "word": "river",
+        "type": "blue"
+    },
+    {
+        "word": "ocean",
+        "type": "red"
+    },
+    {
+        "word": "desert",
+        "type": "assassin"
+    },
+    {
+        "word": "forest",
+        "type": "neutral"
+    }
+]
