@@ -81,10 +81,10 @@ class HistoryTurn:
         return self.correct_guesses >= self.intended_count
 
     def __str__(self) -> str:
-        status = "✓" if self.was_fully_successful else "✗"
+        status = "SUCCESS" if self.was_fully_successful else "FAILED"
         return (
-            f"[{status}] {self.team.value} — {self.clue} "
-            f"→ guesses: {list(self.guesses)} "
+            f"[{status}] {self.team.value} - {self.clue} "
+            f"-> guesses: {list(self.guesses)} "
             f"({self.correct_guesses}/{self.intended_count} correct)"
         )
 

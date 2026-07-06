@@ -47,16 +47,16 @@ class GuessingAgent:
         if history is None:
             history = []
 
-        print(f"\n{'═' * 60}")
-        print(f"  GUESSING AGENT — Processing clue: {clue}")
+        print(f"\n{'=' * 60}")
+        print(f"  GUESSING AGENT - Processing clue: {clue}")
         print(f"  Board has {len(board_words)} unrevealed words")
         print(f"  History has {len(history)} turn(s)")
-        print(f"{'═' * 60}\n")
+        print(f"{'=' * 60}\n")
 
         result = run_pipeline(board_words, clue, history)
 
-        print(f"\n{'─' * 60}")
-        print(f"  ★ Final guesses: {result.guesses}")
-        print(f"{'─' * 60}\n")
+        print(f"\n{'-' * 60}")
+        print(f"  * Final guesses: {result.guesses}")
+        print(f"{'-' * 60}\n")
 
         return result

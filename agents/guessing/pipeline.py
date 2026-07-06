@@ -53,18 +53,18 @@ def run_pipeline(
     print(f"  [3/5] Filtering {len(history)} history turns...")
     informative_turns = history_filter.filter_informative_turns(history)
     print(
-        f"        → {len(informative_turns)} informative turn(s) "
+        f"        -> {len(informative_turns)} informative turn(s) "
         f"(excluded {len(history) - len(informative_turns)} successful)"
     )
 
-    # ── Step 4: History Analysis (LLM) ────────────────────────────
+    # -- Step 4: History Analysis (LLM) ----------------------------
     if informative_turns:
         print(f"  [4/5] Analyzing {len(informative_turns)} informative turn(s) via LLM...")
         danger_evidence = history_analyzer.analyze_history(
             informative_turns, board_words
         )
     else:
-        print(f"  [4/5] No informative history — skipping danger analysis.")
+        print(f"  [4/5] No informative history - skipping danger analysis.")
         danger_evidence = history_analyzer.analyze_history([], board_words)
     danger_map = {e.word.lower(): e.score for e in danger_evidence}
 

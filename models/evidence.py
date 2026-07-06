@@ -82,7 +82,7 @@ class AggregatedEvidence:
             f"semantic={self.semantic_score:+.4f}  "
             f"association={self.association_score:+.4f}  "
             f"danger={self.danger_score:+.4f}  "
-            f"→ final={self.final_score:+.4f}"
+            f"-> final={self.final_score:+.4f}"
         )
 
 
@@ -104,12 +104,12 @@ class GuessResult:
 
     def __str__(self) -> str:
         lines = [
-            f"═══ Guess Result for clue {self.clue_word!r}: {self.clue_number} ═══",
+            f"=== Guess Result for clue {self.clue_word!r}: {self.clue_number} ===",
             f"Selected guesses: {self.guesses}",
             "",
             "Full evidence breakdown:",
         ]
         for ev in self.all_evidence:
-            marker = " ★" if ev.word in self.guesses else ""
+            marker = " *" if ev.word in self.guesses else ""
             lines.append(f"  {ev}{marker}")
         return "\n".join(lines)
